@@ -54,11 +54,11 @@ Questions I answered
 
 Data tutorial YT
 
-It contains approximately 39,000 of loan applications across the whole year of 2021 including the customer’s details, and application information from details require to understand customer’s financial situation and all the other details related to a loan.
+It contains approximately 39,000 of approved loan applications across the whole year of 2021 including the customer’s details, and application information from details require to understand customer’s financial situation and all the other details related to a loan.
 
 ## Tech Stack
 
-Microsoft Excel:Used as the primary environment for data validation, data summarization, and report development.
+Microsoft Excel: Used as the primary environment for data validation, data summarization, and report development.
 
 Pivot Tables: Used to summarize the dataset and prepare calculations for analysis.
 
@@ -74,11 +74,11 @@ Amount Repaid: The total amount received by the bank from borrowers over the per
 
 Interest Rate: Average rate of interest charged on a borrower's loan.
 
-Debt-to-Income (DTI) Ratio: Average of the measure of a borrower's existing monthly debt payments in relation to their monthly income.
+Debt-to-Income (DTI) Rate: Average of the measure of a borrower's existing monthly debt payments in relation to their monthly income.
 
-Good Loans: Loans that are currently active and being fully repaid.
+Good Loans: Loans that are currently active or being fully repaid.
 
-Bad Loans: Applications who have been charged off
+Bad Loans: Applications who have been charged off.
 
 ## Workflow
 
@@ -88,11 +88,11 @@ Understood the meaning of loan-related terms used in banking procedures and thei
 
 Data Summarization
 
-Converted the flat dataset into a structured table, examined each column for potential data quality issues, and prepared the required calculations for data visualization.
+Converted the flat dataset into a structured table, examined each column for potential data quality issues, and prepared the required calculations.
 
 Data Visualization
 
-Developed a two-page Excel report consisting of an Overview and a Detail View to present the prepared data and calculations through visualizations.
+Developed a two-page Excel report consisting of an Overview and a Detail View to present the numbers in visual form navigating through multiple pages of the report.
 
 ## Report Pages
 
@@ -100,18 +100,24 @@ Overview
 
 Presented key financial metrics, including issued loan count, disbursed amount, repaid amount, interest rate, and debt-to-income (DTI) rate. The KPIs include month-over-month and month-to-date comparisons. The page also compares good and bad loans by count and amount, with metrics displayed by loan status. Users can filter the report by customer grade and loan purpose.
 
+![Dashboard Preview](https://github.com/Biswas014/Bank-Loan-Performance-Report/blob/main/Snapshots/overview.PNG)
+
 Detail View
 
 Presented the same key financial metrics as the Overview page, with approved loan counts broken down by month, customer employment length, state, loan purpose, loan term, and residential status. Users can filter the report by customer grade and loan purpose.
-Both Pages: Include a navigation area to move between the report pages.
+
+![Dashboard Preview](https://github.com/Biswas014/Bank-Loan-Performance-Report/blob/main/Snapshots/Detail%20View.PNG)
 
 ## Supporting Pages
 
-Dataset: Contains the raw dataset converted into an Excel table structure.
+Dataset: An overview of the raw dataset converted into an Excel table structure.
+![Dashboard Preview](https://github.com/Biswas014/Bank-Loan-Performance-Report/blob/main/Snapshots/Dataset.PNG)
 
-Calculations: Contains the Pivot Tables used to prepare the calculations and supporting data for the report visuals.
+Calculations: An overview of the Pivot Tables used to prepare the calculations and supporting data for the report visuals.
+![Dashboard Preview](https://github.com/Biswas014/Bank-Loan-Performance-Report/blob/main/Snapshots/Calculations.PNG)
 
 Findings & Recommendations: Presents the key findings from the analysis along with recommendations for further investigation.
+![Dashboard Preview](https://github.com/Biswas014/Bank-Loan-Performance-Report/blob/main/Snapshots/Found%20%26%20Next.PNG)
 
 ## Approach
 
